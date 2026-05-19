@@ -1,0 +1,20 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/*.db
+backend/**/*.db-journal
+backend/**/App_Data/
+backend/MoodTracker.Api/wwwroot/
+
+# Publish output
+publish/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors
+.vs/
+.vscode/
+*.user
